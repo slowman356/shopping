@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nokia 物件誌——一本可以帶回家的生活刊物">
+  <meta name="theme-color" content="#111a22">
+  <meta property="og:title" content="Nokia 物件誌">
+  <meta property="og:description" content="具備購物、會員與營運後台的互動式電商作品。">
+  <meta property="og:type" content="website">
+  <title>Nokia 物件誌 — 不追流行，只收日常</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>NOKIA JOURNAL 07 — 本週選物已更新 ／ 全館滿 NT$2,000 免運</span>
+    <button type="button" aria-label="關閉公告" data-close-announcement>×</button>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-route="home" aria-label="Nokia 首頁">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NOKIA</span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="#home" data-route="home" class="active">首頁</a>
+      <a href="#shop" data-route="shop">選物商城</a>
+      <a href="#member" data-route="member">會員中心</a>
+      <a href="#admin" data-route="admin">品牌後台</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-search-trigger aria-label="搜尋">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+      </button>
+      <button class="icon-button" type="button" data-member-trigger aria-label="會員">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+      </button>
+      <button class="icon-button cart-button" type="button" data-cart-trigger aria-label="購物袋">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 13H5L6 8Z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+    <button class="mobile-menu-button" type="button" data-mobile-menu aria-label="開啟選單">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page active" data-page="home">
+      <div class="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">OBJECTS / TAIPEI / ISSUE 07</p>
+          <h1><span>不追流行，</span><br><span>只收日常。</span></h1>
+          <p class="hero-copy">Nokia 是一本可以帶回家的生活刊物。我們試用、拆解、留下那些真正經得起每天使用的物件。</p>
+          <button class="primary-button" type="button" data-route="shop">
+            翻閱本期選物
+            <span>↗</span>
+          </button>
+          <div class="hero-proof">
+            <div class="avatars">
+              <span style="--avatar:#c98968">晴</span>
+              <span style="--avatar:#7c9485">宇</span>
+              <span style="--avatar:#8a827a">安</span>
+            </div>
+            <p><strong>4.9</strong> / 5<br><span>來自 2,300+ 位生活實踐者</span></p>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1400&q=88" alt="木質單椅與留白空間">
+            <div class="floating-product">
+              <span class="floating-dot"></span>
+              <div>
+                <small>ARCHIVE NO. 07-A</small>
+                <strong>H-03 木構椅</strong>
+              </div>
+              <span>NT$8,900</span>
+            </div>
+          </div>
+          <div class="hero-index">FIELD NOTE <span>／ 07</span></div>
+        </div>
+      </div>
+
+      <section class="feature-strip reveal" aria-label="服務特色">
+        <article>
+          <span class="feature-icon">✦</span>
+          <div><strong>編輯試用</strong><small>每件物品至少共同生活 14 天</small></div>
+        </article>
+        <article>
+          <span class="feature-icon">↺</span>
+          <div><strong>保留反悔</strong><small>不合生活節奏，14 天內退換</small></div>
+        </article>
+        <article>
+          <span class="feature-icon">◇</span>
+          <div><strong>不讓你等</strong><small>現貨物件，48 小時內出門</small></div>
+        </article>
+      </section>
+
+      <section class="section-shell product-section reveal">
+        <div class="section-heading">
+          <div><p class="eyebrow">NOKIA EDIT / 001—004</p><h2>編輯留下的四件事</h2></div>
+          <button class="text-button" type="button" data-route="shop">查看全部 <span>→</span></button>
+        </div>
+        <div class="product-grid featured-grid" data-featured-products></div>
+      </section>
+
+      <section class="story-banner section-shell reveal">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1200&q=85" alt="質感居家角落">
+        </div>
+        <div class="story-content">
+          <p class="eyebrow">MANIFESTO / NOT A TREND REPORT</p>
+          <h2>把物件放進生活，<br>不是把生活塞滿物件。</h2>
+          <p>我們不追逐「必買清單」。好的選物應該安靜地工作，用久之後才發現：原來它已經成為日常的一部分。</p>
+          <button class="text-button light" type="button" data-route="shop">探索我們的選物 <span>→</span></button>
+        </div>
+      </section>
+
+      <section class="section-shell newsletter reveal">
+        <span>✦</span>
+        <h2>一封不急著賣東西的信。</h2>
+        <p>每月兩次，談一件物、一種用法，偶爾也有會員才知道的補貨消息。</p>
+        <form data-newsletter-form>
+          <input type="email" placeholder="your@email.com" aria-label="電子信箱" required>
+          <button type="submit">訂閱</button>
+        </form>
+      </section>
+    </section>
+
+    <section class="page" data-page="shop">
+      <div class="page-hero compact">
+        <div>
+          <p class="eyebrow">OBJECT ARCHIVE / 0001—0099</p>
+          <h1>選物商城</h1>
+          <p>少而精準，是我們看待選物的方式。</p>
+        </div>
+        <div class="page-hero-stamp">NOKIA<br><span>GOOD DAYS</span></div>
+      </div>
+      <section class="shop-layout section-shell">
+        <aside class="filter-panel">
+          <button class="mobile-filter-toggle" type="button" data-mobile-filter-toggle aria-expanded="false">
+            <span>篩選條件</span><i>＋</i>
+          </button>
+          <div class="filter-title"><strong>篩選商品</strong><button type="button" data-clear-filter>清除</button></div>
+          <div class="filter-group">
+            <p>商品分類</p>
+            <label><input type="radio" name="category" value="全部" checked><span>全部商品</span><small data-count="全部"></small></label>
+            <label><input type="radio" name="category" value="居家"><span>居家選物</span><small data-count="居家"></small></label>
+            <label><input type="radio" name="category" value="穿搭"><span>日常穿搭</span><small data-count="穿搭"></small></label>
+            <label><input type="radio" name="category" value="科技"><span>生活科技</span><small data-count="科技"></small></label>
+            <label><input type="radio" name="category" value="香氛"><span>香氛保養</span><small data-count="香氛"></small></label>
+          </div>
+          <div class="filter-group">
+            <p>價格範圍</p>
+            <label><input type="radio" name="price" value="all" checked><span>不限價格</span></label>
+            <label><input type="radio" name="price" value="under1000"><span>NT$1,000 以下</span></label>
+            <label><input type="radio" name="price" value="1000to3000"><span>NT$1,000 – 3,000</span></label>
+            <label><input type="radio" name="price" value="over3000"><span>NT$3,000 以上</span></label>
+          </div>
+        </aside>
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <p>共 <strong data-product-total>0</strong> 件商品</p>
+            <div>
+              <button class="search-pill" type="button" data-search-trigger>⌕ 搜尋商品</button>
+              <select data-sort aria-label="商品排序">
+                <option value="featured">精選排序</option>
+                <option value="low">價格：低至高</option>
+                <option value="high">價格：高至低</option>
+                <option value="new">最新上架</option>
+              </select>
+            </div>
+          </div>
+          <div class="product-grid shop-grid" data-shop-products></div>
+          <div class="empty-state" data-empty-shop hidden>
+            <span>⌕</span><h3>沒有符合條件的商品</h3><p>換個分類或關鍵字試試看。</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" data-page="member">
+      <div class="member-shell section-shell">
+        <aside class="member-sidebar">
+          <div class="member-profile">
+            <div class="profile-avatar">YL</div>
+            <div><small>歡迎回來</small><strong>林予樂</strong><span>品味生活家 · Gold</span></div>
+          </div>
+          <nav>
+            <button type="button" class="active" data-member-tab="overview"><span>⌂</span> 會員首頁</button>
+            <button type="button" data-member-tab="orders"><span>□</span> 我的訂單 <i data-order-badge>2</i></button>
+            <button type="button" data-member-tab="favorites"><span>♡</span> 收藏清單</button>
+            <button type="button" data-member-tab="profile"><span>○</span> 個人資料</button>
+          </nav>
+          <button class="signout-button" type="button">↪ 登出</button>
+        </aside>
+        <div class="member-content">
+          <div class="member-tab active" data-member-panel="overview">
+            <div class="content-heading"><div><p class="eyebrow">NOKIA FIELD CLUB / MEMBER 0284</p><h1>午安，予樂</h1><span>你的選物、點數與生活紀錄，都收在這裡。</span></div><div class="date-chip" data-today></div></div>
+            <div class="membership-card">
+              <div class="card-glow"></div>
+              <div class="member-card-top"><span class="brand mini"><i>N</i> NOKIA</span><span>GOLD MEMBER</span></div>
+              <div class="points"><small>目前點數</small><strong>2,480 <span>pts</span></strong><p>再消費 NT$1,520 即可升級 Platinum</p><div class="progress"><i style="width:62%"></i></div></div>
+              <div class="member-card-bottom"><span>LIN YU-LE</span><span>有效期限 2027.06</span></div>
+            </div>
+            <div class="quick-stats">
+              <article><span>待出貨</span><strong data-pending-count>1</strong><small>筆訂單</small></article>
+              <article><span>收藏清單</span><strong data-favorite-count>3</strong><small>件商品</small></article>
+              <article><span>可用優惠</span><strong>4</strong><small>張票券</small></article>
+            </div>
+            <div class="recent-orders">
+              <div class="section-heading small"><div><h2>最近訂單</h2><p>追蹤你的每一筆選擇</p></div><button class="text-button" type="button" data-member-tab="orders">查看全部 →</button></div>
+              <div data-recent-orders></div>
+            </div>
+          </div>
+          <div class="member-tab" data-member-panel="orders">
+            <div class="content-heading"><div><p class="eyebrow">ORDER HISTORY</p><h1>我的訂單</h1><span>查看所有購買紀錄與配送進度。</span></div></div>
+            <div class="order-list" data-all-orders></div>
+          </div>
+          <div class="member-tab" data-member-panel="favorites">
+            <div class="content-heading"><div><p class="eyebrow">MY WISHLIST</p><h1>收藏清單</h1><span>把喜歡留著，慢慢決定也很好。</span></div></div>
+            <div class="product-grid favorite-grid" data-favorite-products></div>
+          </div>
+          <div class="member-tab" data-member-panel="profile">
+            <div class="content-heading"><div><p class="eyebrow">PROFILE</p><h1>個人資料</h1><span>管理你的聯絡資訊與常用地址。</span></div></div>
+            <form class="profile-form" data-profile-form>
+              <div class="form-field"><label>姓名</label><input value="林予樂" required></div>
+              <div class="form-field"><label>電子信箱</label><input type="email" value="yule.lin@example.com" required></div>
+              <div class="form-field"><label>手機號碼</label><input value="0912 345 678"></div>
+              <div class="form-field full"><label>常用地址</label><input value="台北市大安區新生南路二段 18 號"></div>
+              <button class="primary-button" type="submit">儲存變更</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page admin-page" data-page="admin">
+      <aside class="admin-sidebar">
+        <a class="brand admin-brand" href="#admin" data-route="admin"><span class="brand-mark">N</span><span class="brand-name">NOKIA</span><small>ADMIN</small></a>
+        <nav>
+          <p>營運管理</p>
+          <button class="active" type="button" data-admin-tab="dashboard"><span>⌂</span> 總覽</button>
+          <button type="button" data-admin-tab="products"><span>□</span> 商品管理</button>
+          <button type="button" data-admin-tab="orders"><span>≡</span> 訂單管理 <i data-admin-order-badge>3</i></button>
+          <button type="button" data-admin-tab="members"><span>○</span> 會員管理</button>
+          <p>行銷工具</p>
+          <button type="button"><span>♢</span> 優惠活動</button>
+          <button type="button"><span>◇</span> 分析報表</button>
+        </nav>
+        <div class="admin-user">
+          <div>CM</div><span><strong>陳美玲</strong><small>商店管理員</small></span><button>⋮</button>
+        </div>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-topbar">
+          <div class="admin-search">⌕ <input placeholder="搜尋訂單、商品或會員..."></div>
+          <div><button class="notification-button">♢<i></i></button><span class="status-live"><i></i> 商店營運中</span><button class="view-store" type="button" data-route="home">查看商店 ↗</button></div>
+        </header>
+        <div class="admin-panel active" data-admin-panel="dashboard">
+          <div class="admin-heading"><div><p>2026 年 7 月 2 日 · 星期四</p><h1>營運總覽</h1></div><button class="secondary-button">匯出報表 ↓</button></div>
+          <div class="metric-grid">
+            <article><div><span>今日營業額</span><i class="metric-icon green">↗</i></div><strong data-revenue>NT$ 48,620</strong><p class="up">↑ 12.8% <span>較昨日</span></p></article>
+            <article><div><span>今日訂單</span><i class="metric-icon sand">□</i></div><strong data-order-count>36</strong><p class="up">↑ 8.2% <span>較昨日</span></p></article>
+            <article><div><span>網站訪客</span><i class="metric-icon blue">○</i></div><strong>1,284</strong><p class="up">↑ 18.4% <span>較昨日</span></p></article>
+            <article><div><span>轉換率</span><i class="metric-icon lilac">%</i></div><strong>2.81%</strong><p class="down">↓ 0.3% <span>較昨日</span></p></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>銷售趨勢</h3><p>過去 7 天營業額</p></div><select><option>近 7 天</option><option>近 30 天</option></select></div>
+              <div class="chart-summary"><strong>NT$ 286,450</strong><span>↑ 14.2%</span></div>
+              <div class="chart-area">
+                <div class="y-labels"><span>60K</span><span>40K</span><span>20K</span><span>0</span></div>
+                <svg viewBox="0 0 700 220" preserveAspectRatio="none" aria-label="銷售趨勢圖">
+                  <defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#61766a" stop-opacity=".25"/><stop offset="100%" stop-color="#61766a" stop-opacity="0"/></linearGradient></defs>
+                  <g class="grid-lines"><line x1="0" y1="15" x2="700" y2="15"/><line x1="0" y1="78" x2="700" y2="78"/><line x1="0" y1="141" x2="700" y2="141"/><line x1="0" y1="204" x2="700" y2="204"/></g>
+                  <path class="area" d="M0 180 C70 165,95 120,145 135 S240 160,285 100 S380 55,425 88 S515 135,560 75 S650 48,700 30 L700 220 L0 220Z"/>
+                  <path class="line" d="M0 180 C70 165,95 120,145 135 S240 160,285 100 S380 55,425 88 S515 135,560 75 S650 48,700 30"/>
+                  <g class="points"><circle cx="0" cy="180" r="4"/><circle cx="145" cy="135" r="4"/><circle cx="285" cy="100" r="4"/><circle cx="425" cy="88" r="4"/><circle cx="560" cy="75" r="4"/><circle cx="700" cy="30" r="4"/></g>
+                </svg>
+                <div class="x-labels"><span>6/26</span><span>6/27</span><span>6/28</span><span>6/29</span><span>6/30</span><span>7/1</span><span>今日</span></div>
+              </div>
+            </article>
+            <article class="category-card">
+              <div class="card-heading"><div><h3>類別銷售</h3><p>本月銷售佔比</p></div><button>•••</button></div>
+              <div class="donut-wrap">
+                <div class="donut"><div><strong>NT$620K</strong><span>本月總額</span></div></div>
+                <div class="legend"><p><i style="--c:#586e63"></i><span>居家選物</span><strong>42%</strong></p><p><i style="--c:#c7926d"></i><span>日常穿搭</span><strong>28%</strong></p><p><i style="--c:#c6b69d"></i><span>生活科技</span><strong>18%</strong></p><p><i style="--c:#ddd8cf"></i><span>香氛保養</span><strong>12%</strong></p></div>
+              </div>
+            </article>
+          </div>
+          <div class="admin-bottom-grid">
+            <article class="orders-card">
+              <div class="card-heading"><div><h3>最新訂單</h3><p>需要你關注的訂單</p></div><button class="text-button" type="button" data-admin-tab="orders">查看全部 →</button></div>
+              <div class="admin-order-table" data-admin-orders></div>
+            </article>
+            <article class="stock-card">
+              <div class="card-heading"><div><h3>庫存提醒</h3><p>低於安全庫存的商品</p></div><span data-low-stock-count>3 件</span></div>
+              <div data-stock-alerts></div>
+              <button class="stock-button" type="button" data-admin-tab="products">管理所有庫存 →</button>
+            </article>
+          </div>
+        </div>
+        <div class="admin-panel" data-admin-panel="products">
+          <div class="admin-heading"><div><p>管理商品內容、售價與庫存</p><h1>商品管理</h1></div><button class="primary-button" type="button" data-open-product-modal>＋ 上架新商品</button></div>
+          <div class="management-card">
+            <div class="management-toolbar"><div class="admin-search">⌕ <input placeholder="搜尋商品..." data-product-admin-search></div><div><select data-admin-category><option value="全部">全部分類</option><option>居家</option><option>穿搭</option><option>科技</option><option>香氛</option></select><button class="secondary-button">篩選</button></div></div>
+            <div class="product-table" data-product-table></div>
+          </div>
+        </div>
+        <div class="admin-panel" data-admin-panel="orders">
+          <div class="admin-heading"><div><p>追蹤訂單與配送狀態</p><h1>訂單管理</h1></div><button class="secondary-button">匯出訂單 ↓</button></div>
+          <div class="management-card">
+            <div class="status-tabs"><button class="active">全部 <span data-orders-total></span></button><button>待處理 <span>2</span></button><button>配送中 <span>1</span></button><button>已完成 <span>18</span></button></div>
+            <div class="full-order-table" data-full-order-table></div>
+          </div>
+        </div>
+        <div class="admin-panel" data-admin-panel="members">
+          <div class="admin-heading"><div><p>了解你的核心顧客</p><h1>會員管理</h1></div><button class="secondary-button">匯出會員 ↓</button></div>
+          <div class="member-metrics"><article><span>會員總數</span><strong>8,642</strong><small>本月 +284</small></article><article><span>活躍會員</span><strong>3,127</strong><small>36.2%</small></article><article><span>平均消費</span><strong>NT$2,840</strong><small>↑ 8.6%</small></article></div>
+          <div class="management-card member-admin-table">
+            <div class="table-head"><span>會員</span><span>等級</span><span>累計消費</span><span>最近訂單</span><span>狀態</span></div>
+            <div class="table-row"><span class="customer"><i>YL</i><em><strong>林予樂</strong><small>yule.lin@example.com</small></em></span><span>Gold</span><span>NT$28,420</span><span>2026/07/02</span><span class="status complete">活躍</span></div>
+            <div class="table-row"><span class="customer"><i>CH</i><em><strong>王嘉禾</strong><small>chiaho@example.com</small></em></span><span>Silver</span><span>NT$12,680</span><span>2026/06/28</span><span class="status complete">活躍</span></div>
+            <div class="table-row"><span class="customer"><i>YS</i><em><strong>張以心</strong><small>yishin@example.com</small></em></span><span>Platinum</span><span>NT$64,820</span><span>2026/06/25</span><span class="status pending">待喚回</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-dock" aria-label="手機快捷導覽">
+    <button type="button" data-route="home"><span>⌂</span>首頁</button>
+    <button type="button" data-route="shop"><span>□</span>商城</button>
+    <button type="button" data-route="member"><span>○</span>會員</button>
+    <button type="button" data-mobile-cart><span>◇</span>購物袋<i data-mobile-cart-count>0</i></button>
+  </nav>
+
+  <footer>
+    <div class="footer-brand"><a class="brand" href="#home" data-route="home"><span class="brand-mark">N</span><span class="brand-name">NOKIA</span></a><p>一本可以帶回家的生活刊物。</p></div>
+    <div><strong>探索</strong><a href="#shop" data-route="shop">所有商品</a><a href="#shop" data-route="shop">本週精選</a><a href="#shop" data-route="shop">新品上架</a></div>
+    <div><strong>服務</strong><a href="#member" data-route="member">會員中心</a><a href="#">配送說明</a><a href="#">退換貨政策</a></div>
+    <div><strong>關於</strong><a href="#">品牌故事</a><a href="#">選物理念</a><a href="#">聯絡我們</a></div>
+    <div class="footer-bottom"><span>MADE BY NOKIA</span><span>TAIPEI · TAIWAN</span></div>
+  </footer>
+
+  <div class="drawer-backdrop" data-drawer-backdrop></div>
+  <aside class="cart-drawer" aria-label="購物袋" data-cart-drawer>
+    <div class="drawer-header"><div><p class="eyebrow">YOUR BAG</p><h2>購物袋 <span data-drawer-count>(0)</span></h2></div><button type="button" data-cart-close>×</button></div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="cart-empty" data-cart-empty><div>◇</div><h3>購物袋還是空的</h3><p>把喜歡的選物帶回家吧。</p><button class="primary-button" type="button" data-cart-shop>前往選物商城</button></div>
+    <div class="cart-summary" data-cart-summary>
+      <div class="shipping-progress"><p><span data-shipping-message>再 NT$2,000 即享免運</span><strong data-shipping-percent>0%</strong></p><div><i data-shipping-bar></i></div></div>
+      <div class="summary-row"><span>商品小計</span><strong data-cart-subtotal>NT$0</strong></div>
+      <div class="summary-row"><span>運費</span><strong data-shipping-fee>NT$120</strong></div>
+      <div class="summary-row total"><span>合計</span><strong data-cart-total>NT$0</strong></div>
+      <button class="primary-button checkout-button" type="button" data-checkout>前往結帳 <span>→</span></button>
+      <small>安全結帳 · 支援信用卡與超商取貨</small>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" data-modal-backdrop></div>
+  <section class="modal search-modal" data-search-modal aria-modal="true" role="dialog">
+    <button class="modal-close" type="button" data-modal-close>×</button>
+    <p class="eyebrow">SEARCH NOKIA</p>
+    <h2>今天想找什麼？</h2>
+    <div class="global-search">⌕ <input type="search" placeholder="輸入商品名稱或分類..." data-global-search></div>
+    <div class="search-results" data-search-results></div>
+  </section>
+
+  <section class="modal checkout-modal" data-checkout-modal aria-modal="true" role="dialog">
+    <button class="modal-close" type="button" data-modal-close>×</button>
+    <div class="checkout-header"><p class="eyebrow">SECURE CHECKOUT</p><h2>完成你的訂單</h2><div class="checkout-steps"><span class="active">1 配送資訊</span><i></i><span>2 付款方式</span><i></i><span>3 完成</span></div></div>
+    <form data-checkout-form>
+      <div class="form-field"><label>收件人</label><input name="name" value="林予樂" required></div>
+      <div class="form-field"><label>手機號碼</label><input name="phone" value="0912 345 678" required></div>
+      <div class="form-field full"><label>配送方式</label><div class="option-cards"><label><input type="radio" name="delivery" value="宅配" checked><span><strong>宅配到府</strong><small>預計 2–3 個工作天</small></span><em>NT$120</em></label><label><input type="radio" name="delivery" value="超商"><span><strong>超商取貨</strong><small>預計 3–5 個工作天</small></span><em>NT$60</em></label></div></div>
+      <div class="form-field full"><label>配送地址</label><input name="address" value="台北市大安區新生南路二段 18 號" required></div>
+      <div class="form-field full"><label>付款方式</label><div class="option-cards horizontal"><label><input type="radio" name="payment" value="信用卡" checked><span><strong>信用卡</strong><small>VISA · Mastercard · JCB</small></span></label><label><input type="radio" name="payment" value="貨到付款"><span><strong>貨到付款</strong><small>取件時付款</small></span></label></div></div>
+      <div class="checkout-total"><span>應付金額</span><strong data-checkout-total>NT$0</strong></div>
+      <button class="primary-button" type="submit">確認付款並成立訂單</button>
+    </form>
+  </section>
+
+  <section class="modal success-modal" data-success-modal aria-modal="true" role="dialog">
+    <div class="success-mark">✓</div>
+    <p class="eyebrow">ORDER CONFIRMED</p>
+    <h2>謝謝你的選擇。</h2>
+    <p>訂單已經成立，我們會用心準備，<br>讓它平安抵達你的日常。</p>
+    <div class="success-order"><span>訂單編號</span><strong data-success-order-id>#MR26070201</strong></div>
+    <button class="primary-button" type="button" data-view-order>查看訂單</button>
+    <button class="text-button" type="button" data-continue-shopping>繼續逛逛</button>
+  </section>
+
+  <section class="modal product-modal" data-product-modal aria-modal="true" role="dialog">
+    <button class="modal-close" type="button" data-modal-close>×</button>
+    <p class="eyebrow">NEW PRODUCT</p>
+    <h2>上架新商品</h2>
+    <form data-product-form>
+      <div class="form-field full"><label>商品名稱</label><input name="name" placeholder="例如：亞麻編織桌燈" required></div>
+      <div class="form-field"><label>商品分類</label><select name="category" required><option value="居家">居家選物</option><option value="穿搭">日常穿搭</option><option value="科技">生活科技</option><option value="香氛">香氛保養</option></select></div>
+      <div class="form-field"><label>售價</label><input name="price" type="number" min="1" placeholder="2800" required></div>
+      <div class="form-field"><label>庫存</label><input name="stock" type="number" min="0" placeholder="20" required></div>
+      <div class="form-field"><label>商品標籤</label><input name="tag" placeholder="新品"></div>
+      <div class="form-field full"><label>商品圖片網址</label><input name="image" type="url" placeholder="https://...（未填將使用預設圖片）"></div>
+      <div class="form-field full"><label>商品說明</label><textarea name="description" rows="3" placeholder="描述這件選物的材質、設計與使用感受..."></textarea></div>
+      <div class="form-actions"><button class="secondary-button" type="button" data-modal-close>取消</button><button class="primary-button" type="submit">儲存並上架</button></div>
+    </form>
+  </section>
+
+  <div class="toast" data-toast><span>✓</span><p></p></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
